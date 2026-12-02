@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="309" height="20">
+    <linearGradient id="b" x2="0" y2="100%">
+        <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+        <stop offset="1" stop-opacity=".1"/>
+    </linearGradient>
+    <mask id="anybadge_23">
+        <rect width="309" height="20" rx="3" fill="#fff"/>
+    </mask>
+    <g mask="url(#anybadge_23)">
+        <path fill="#555" d="M0 0h132v20H0z"/>
+        <path fill="#b2c000" d="M132 0h177v20H132z"/>
+        <path fill="url(#b)" d="M0 0h309v20H0z"/>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11">
+        <text x="67.0" y="15" fill="#010101" fill-opacity=".3">Donkey Kong 64 (US)</text>
+        <text x="66.0" y="14">Donkey Kong 64 (US)</text>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11">
+        <text x="221.5" y="15" fill="#010101" fill-opacity=".3">53.6500% | 3777/4502 funcs</text>
+        <text x="220.5" y="14">53.6500% | 3777/4502 funcs</text>
+    </g>
+</svg>

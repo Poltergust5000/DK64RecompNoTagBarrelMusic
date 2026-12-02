@@ -1,0 +1,16 @@
+[manifest]
+id = "dk64_no_tag_music"
+version = "1.0.0"
+display_name = "No Tag Barrel Music"
+description = "Removes Tag Barrel music everywhere, not just in Hideout Helm"
+short_description = "Removes Tag Barrel music everywhere, not just in Hideout Helm"
+authors = [ "Poltergust5000" ]
+game_id = "dk64"
+minimum_recomp_version = "1.0.0"
+
+[inputs]
+elf_path = "build/mod.elf"
+mod_filename = "dk64_no_tag_music"
+func_reference_syms_file = "Dk64Syms/dump.toml"
+data_reference_syms_files = [ "Dk64Syms/data_dump.toml" ]
+additional_files = ["thumb.dds"]
